@@ -68,6 +68,6 @@ CREATE INDEX IF NOT EXISTS idx_dishes_visit ON dishes(visit_id);
 -- Default password: matcha2024
 -- bcrypt hash of 'matcha2024' with 10 rounds
 INSERT INTO users (username, display_name, password_hash) VALUES
-  ('MBautista', 'M. Bautista', '$2a$10$8KzVNxhRvBGOPjKBqEz.6OzHkNEZhB1nFGXsHLk.ZxJZbFOdKiWEm'),
-  ('Ferssita', 'Ferssita', '$2a$10$8KzVNxhRvBGOPjKBqEz.6OzHkNEZhB1nFGXsHLk.ZxJZbFOdKiWEm')
+  ('MBautista', 'M. Bautista', '$2b$10$ctbaLhc33ke1KtPDIpD9A.ge3Cv//xQHCSorO3JKmMYVJyVnN5Gj.'),
+  ('Ferssita', 'Ferssita', '$2b$10$ctbaLhc33ke1KtPDIpD9A.ge3Cv//xQHCSorO3JKmMYVJyVnN5Gj.')
 ON CONFLICT (username) DO NOTHING;
